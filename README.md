@@ -87,3 +87,7 @@ Double-click **`launch.bat`** (or create a Desktop shortcut pointing to `venv\Sc
 - **Meta NLLB-200** — CC-BY-NC 4.0 (Non-Commercial Research License; check Meta's model license before commercial deployment)
 - **diarize / WeSpeaker** — Apache 2.0 License
 - **FFmpeg**, **PyTorch**, **Hugging Face Transformers**, **NumPy**, **SoundFile**, **python-docx**, **odfpy**
+
+## Development Note
+
+This project was architected, tested, and refined by **PainthamizhRaja** with AI-assisted coding support.
