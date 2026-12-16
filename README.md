@@ -3,6 +3,9 @@
 **100% Offline Audio & Video Transcriber, Speaker Diarizer, and Bidirectional Translator for Windows**  
 Supports **Tamil (`ta`)**, **English (`en`)**, **Malayalam (`ml`)**, and **Hindi (`hi`)** with zero cloud uploads or API keys.
 
+<img width="1238" height="1135" alt="image" src="https://github.com/user-attachments/assets/9913b3cd-acd9-4d52-90b1-07d94774748b" />
+
+
 ---
 
 ## Key Features
