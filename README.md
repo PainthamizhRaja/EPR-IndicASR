@@ -1,7 +1,6 @@
 # EPR-IndicASR Software
 
-**100% Offline Audio & Video Transcriber, Speaker Diarizer, and Bidirectional Translator for Windows**  
-Supports **Tamil (`ta`)**, **English (`en`)**, **Malayalam (`ml`)**, and **Hindi (`hi`)** with zero cloud uploads or API keys.
+**100% Offline Audio & Video Transcriber, Speaker Diarizer, and Bidirectional Translator for Windows.** Supports **Tamil (`ta`)**, **English (`en`)**, **Malayalam (`ml`)**, and **Hindi (`hi`)** with zero cloud uploads or API keys.
 
 <img width="1235" height="976" alt="image" src="https://github.com/user-attachments/assets/68fecaf0-adda-414f-85ba-cf4c8d066b9d" /> <img width="1237" height="971" alt="image" src="https://github.com/user-attachments/assets/92d06c17-a31a-409c-a562-0baab666b877" />
 
