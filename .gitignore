@@ -1,0 +1,42 @@
+# Python virtual environments & bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime app state, logs & autosaves
+autosaves/
+error.log
+window_state.json
+
+# Local AI model weights & large media/binaries
+models/
+*.onnx
+*.bin
+*.safetensors
+*.pt
+*.pth
+ffmpeg.exe
+ffprobe.exe
+
+# Audio / Video test files
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.opus
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
